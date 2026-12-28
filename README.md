@@ -82,19 +82,9 @@ $$
 - 可將時間序列資料輸出為 CSV。
 - 對不合理輸入、過多時間步數及非正溫度等情況提供基本錯誤處理。
 
-## 4. 安裝方式
+## 4. 使用方式
 
-建議使用 Python 3。安裝必要套件：
-
-```bash
-python -m pip install numpy matplotlib
-```
-
-`csv` 和 `math` 為 Python 標準函式庫，不需要另外安裝。
-
-## 5. 使用方式
-
-將 `ChemThermo_2_0.py` 與本 README 放在同一資料夾，在終端機執行：
+在終端機執行ChemThermo_2_0.py：
 
 ```bash
 python ChemThermo_2_0.py
@@ -118,7 +108,7 @@ python ChemThermo_2_0.py
 | R2 反應焓 ΔH₂ | +40,000 | J/mol |
 | 體積熱容量 | 4,000 | J/(L·K) |
 
-## 6. 執行成果展示與參數測試
+## 5. 執行成果展示與參數測試
 
 以下測試使用程式內的 `simulate()` 函式，以預設條件為基準，每次只改變一個參數，其餘參數不變。這些是**程式數值模擬結果，不是實驗室實測數據**。
 
@@ -175,7 +165,7 @@ python ChemThermo_2_0.py
 
 執行程式後，建議將實際產生的圖表截圖放在此處，作為 GitHub 專題成果展示。
 
-## 7. 程式架構
+## 6. 程式架構
 
 | 函式 | 功能 |
 |---|---|
@@ -189,7 +179,7 @@ python ChemThermo_2_0.py
 | `save_csv()` | 將模擬資料輸出為 CSV |
 | `main()` | 控制整體執行流程及重複模擬 |
 
-## 8. 模型假設與限制
+## 7. 模型假設與限制
 
 - 反應器假設為批次、定容、充分混合及絕熱系統。
 - 僅考慮 A → B 與 A → C 兩條不可逆平行反應。
@@ -200,7 +190,7 @@ python ChemThermo_2_0.py
 - 能量模型以 ΔH 和指定體積熱容量估算溫度變化，屬簡化教學模型，並非完整嚴格的定容能量衡算。
 - 模型參數為示範用設定，並非特定真實化學反應的實驗參數。
 
-## 9. 參考資料
+## 8. 參考資料
 
 - OpenStax, *Chemistry 2e*, Chemical Kinetics（反應速率與反應動力學）：https://openstax.org/details/books/chemistry-2e
 - OpenStax, *Chemistry 2e*, Thermodynamics（熱力學基礎）：https://openstax.org/details/books/chemistry-2e
